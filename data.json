@@ -1,0 +1,36 @@
+{
+  "students": [
+    {
+      "id": 1,
+      "name": "Boopathi",
+      "age": 20,
+      "courses": [
+        "Python"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Alex",
+      "age": 20,
+      "courses": [
+        "c programming"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "id": 1,
+      "name": "Python",
+      "students": [
+        1
+      ]
+    },
+    {
+      "id": 2,
+      "name": "c programming",
+      "students": [
+        2
+      ]
+    }
+  ]
+}
